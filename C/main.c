@@ -8,7 +8,8 @@ int main (int argc, char* argv[]) {
     FILE *inputFile = NULL;
     char* filename, *input, *rank_or_select;
     int length = 0, block, superblock, bound, Rank, Select, i;
-    char c, s_char;
+    int c;
+    char s_char;
     bool header_line = false;
     WaveletTree *tree = NULL;
     struct timeval start_time, end_time;

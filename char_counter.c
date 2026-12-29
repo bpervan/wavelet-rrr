@@ -7,7 +7,8 @@ int main (int argc, char* argv[]) {
     FILE *inputFile = NULL;
     char* filename, *input, *rank_or_select;
     int length = 0, bound, Rank, Select, i;
-    char c, s_char;
+    int c;
+    char s_char;
     int header_line = 0;
     struct timeval start_time, end_time;
     long us;
